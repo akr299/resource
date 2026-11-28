@@ -7,6 +7,9 @@ Stirngらしい
 型　String 1.1:00:00 とか1:00:00とか1.1：00：00.100000とかで帰ってくる
 dateDifference(variables('test1'),variables('test5'))
 
+2
+
+
 
 ■よって分岐使用する。下記参照
 if(
@@ -87,4 +90,10 @@ sp-card-subContainerの要素にスタイルを記載すればOKなんかオペ�
 
 ■完了が大量問題
 今日とnullのみに絞ったビューを作ったら解決
+
+
+blobtestakiraohira
+vMNxg/qpOmCm3AdnT0m6klfUnVgeU8v49U40m3ecRqpjDEx0uq0wQ4av+7aShUOVtsgvBwj+T7NE+AStOi+54A==
+DefaultEndpointsProtocol=https;AccountName=blobtestakiraohira;AccountKey=vMNxg/qpOmCm3AdnT0m6klfUnVgeU8v49U40m3ecRqpjDEx0uq0wQ4av+7aShUOVtsgvBwj+T7NE+AStOi+54A==;EndpointSuffix=core.windows.net
+
 
